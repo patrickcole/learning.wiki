@@ -177,7 +177,9 @@ Promise.allSettled([p1, p2])
 
 ## Dynamic Import
 
-This pattern has been around since Webpack introduced the idea of importing code for bundles. Now ES11 adds this feature natively.
+> I've got a [page](/modules/Dynamic-Import.md) for this and will be migrating this content over once it's fully implemented.
+
+This pattern has been around since Webpack introduced the idea of importing code for bundles. This is also essential in the idea of code splitting. Rather than having to provide all code up-front, code can be loaded in on-demand via Dynamic Imports. Now ES11 adds this feature natively.
 
 ***Alert.js***
 ```js
@@ -266,6 +268,8 @@ By using `globalThis` to match either the `window` or `global` object, developer
 
 Increases the amount of numbers available in JavaScript.
 
+The previous max limit was at 2⁵³
+
 > Note: Numbers that go beyond the previous max number will need to have a `n` appended for the JS engine to recognize them as a `BigInt`
 
 ## Module Namespace Exports
@@ -293,3 +297,5 @@ console.log(import.meta);
 
 - [The Latest Features Added to JavaScript in ECMAScript 2020 - Telerik](https://www.telerik.com/blogs/latest-features-javascript-ecmascript-2020)
 - [10 New JavaScript Features in ES2020 That You Should Know - FreeCodeCamp](https://www.freecodecamp.org/news/javascript-new-features-es2020/)
+- [7 New Features Shipping With ES2020 - BetterProgramming](https://medium.com/better-programming/8-new-features-shipping-with-es2020-7a2721f710fb)
+- [ES2020 Has Been Finalized. Here is What I’m Excited About - Bits and Pieces](https://blog.bitsrc.io/es2020-has-been-finalized-here-is-what-im-excited-about-414959bc2f7f)
