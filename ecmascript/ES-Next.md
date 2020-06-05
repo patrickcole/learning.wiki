@@ -177,7 +177,7 @@ Promise.allSettled([p1, p2])
 
 ## Dynamic Import
 
-> I've got a [page](.//Dynamic-Import.md) for this and will be migrating this content over once it's fully implemented.
+> I've got a [page](./Dynamic-Import.md) for this and will be migrating this content over once it's fully implemented.
 
 This pattern has been around since Webpack introduced the idea of importing code for bundles. This is also essential in the idea of code splitting. Rather than having to provide all code up-front, code can be loaded in on-demand via Dynamic Imports. Now ES11 adds this feature natively.
 
