@@ -196,6 +196,15 @@ import('/components/Alert.js')
   })
 ```
 
+Here's another example, with a little more context (derived from Freecodecamp.org example):
+
+```js
+if ( condition ) {
+  const module = await import('./Number.js')
+  module.addNumbers(3,4,5);
+}
+```
+
 ## MatchAll
 
 Useful for RegularExpressions (RegEx) matching on a string to find all matches and return back positions:
@@ -257,8 +266,30 @@ By using `globalThis` to match either the `window` or `global` object, developer
 
 Increases the amount of numbers available in JavaScript.
 
+> Note: Numbers that go beyond the previous max number will need to have a `n` appended for the JS engine to recognize them as a `BigInt`
+
+## Module Namespace Exports
+
+Previously, namespaces could be assigned on the `import` statement with JavaScript Modules. Now, namespaces can be assigned on the `export` statement as well:
+
+```js
+export * as utils from './utils.mjs';
+```
+
+## Import Meta Information
+
+```html
+<script type="module" src="module.js"></script>
+```
+
+```js
+console.log(import.meta);
+// => { url: "file:///home/user/module.js" }
+```
+
 -----
 
 ## Sources
 
-[The Latest Features Added to JavaScript in ECMAScript 2020 - Telerik](https://www.telerik.com/blogs/latest-features-javascript-ecmascript-2020)
+- [The Latest Features Added to JavaScript in ECMAScript 2020 - Telerik](https://www.telerik.com/blogs/latest-features-javascript-ecmascript-2020)
+- [10 New JavaScript Features in ES2020 That You Should Know - FreeCodeCamp](https://www.freecodecamp.org/news/javascript-new-features-es2020/)

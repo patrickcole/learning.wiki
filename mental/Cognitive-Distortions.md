@@ -82,4 +82,4 @@
 
 ## Sources
 
-[10 Cognitive Distortions Sabotaging Your Brain - iqdoodle.com](https://iqdoodle.com/cognitive-distortions/)
+- [10 Cognitive Distortions Sabotaging Your Brain - iqdoodle.com](https://iqdoodle.com/cognitive-distortions/)
