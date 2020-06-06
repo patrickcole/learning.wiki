@@ -291,6 +291,24 @@ console.log(import.meta);
 // => { url: "file:///home/user/module.js" }
 ```
 
+## Native FileSystem API
+
+- opens up the ability to interact with user's filesystem
+- obvious security concerns are in discussion/planning
+- must be granted permission to access files
+- system files and folders are not allowed to be accessed
+
+## Numeric Seperators
+
+- the use of an `_` underscore can now be used as a numeric separator
+
+```js
+console.log( 1_000_000_000_000 ); // => 1,000,000,000,000
+console.log( 1_050.95 ); // => 1,050.95
+let amount = 39_99;
+console.log(amount); // => 3999
+```
+
 -----
 
 ## Sources
