@@ -151,6 +151,81 @@ By using `extends` to establish the base class and then running `super()` inside
 
 Being that the `MedStudent` extended the `Student` class the prototype of `MedStudent` will be the `Student` class. Nothing changes to the `Student` class, it just has been used as a base for another class.
 
+## Beware of God Objects
+
+Sometimes your classes or objects will need to share properties or methods later on during the development cycle. The natural solution might be to refactor your classes so they all inherit from what is known as a `God object`. However, this seemingly easy solution can potentially cause issues later on.
+
+> With inheritance, you structure your classes around what they are, a User, an Animal, a Dog, a Cat - all of those words encapsulate a meaning centered around what those things are.
+
+Perhaps take a look at what those objects can do. In the future, these objects may change and become difficult to bootstrap new features or ideas onto them. Taking this approach is thinking of objects in more of a **Composition**
+
+## Composition
+
+Rather than building dedicated objects using `Class` that are extended, the idea of composition takes what those objects can do. The basic rule of thumb is to develop the actions into dedicated functions that can be applied to an object, via a function constructor.
+
+Take this example:
+
+```js
+const eater = (state) => ({
+  eat(amount) {
+    console.log(`${state.name} is eating.`)
+    state.energy += amount
+  }
+})
+
+const sleeper = (state) => ({
+  sleep(length) {
+    console.log(`${state.name} is sleeping.`)
+    state.energy += length
+  }
+})
+
+const barker = (state) => ({
+  bark() {
+    console.log('Woof Woof!')
+    state.energy -= .1
+  }
+})
+```
+
+We have two actions that any object can perform, regardless of what that object is. If we wanted to declare a Dog that barks in addition to eating and sleeping, we can. For the Cat object, we could just compose an object with eating and sleeping.
+
+```js
+function Dog (name, energy, breed) {
+
+  // using object shorthand:
+  let dog = { name, energy, breed }
+
+  // now add all these functions to the Dog object:
+  return Object.assign(
+    dog,
+    eater(dog),
+    sleeper(dog),
+    barker(dog)
+  )
+}
+
+// now the cat:
+function Cat (name, energy, declawed) {
+
+  // again, using object shorthand:
+  let cat = { name, energy, declawed }
+
+  return Object.assign(
+    cat,
+    eater(cat),
+    sleeper(cat)
+  )
+}
+
+// now each can still be used:
+let rocky = new Dog("Rocky", 100, "Goldendoodle");
+rocky.eat(10); // => "Rocky is eating"
+rocky.bark(); // => "Woof Woof!"
+```
+
+This makes sharable actions more flexible to be added or removed in future updates. The allure of using `Class` to make objects inherit shared properties or methods is easy to fall under. Developers should be aware of how to plan out their objects so that they don't fall in the trap of having to refactor with `God objects`.
+
 -----
 
 ## Sources
@@ -158,3 +233,5 @@ Being that the `MedStudent` extended the `Student` class the prototype of `MedSt
 - [Classes in JavaScript - Dev.to](https://dev.to/samanthaming/classes-in-javascript-30n8)
 - [How Classes work in JavaScript](https://codeburst.io/how-classes-work-in-javascript-b12d1889048f)
 - [Object Oriented Programming in JavaScript – Explained with Examples](https://www.freecodecamp.org/news/how-javascript-implements-oop/)
+- [JavaScript Inheritance vs Composition](https://tylermcginnis.com/javascript-inheritance-vs-composition/)
+- [JavaScript Private and Public Class Fields](https://tylermcginnis.com/javascript-private-and-public-class-fields/)
