@@ -207,7 +207,7 @@ if ( condition ) {
 }
 ```
 
-## MatchAll
+## [MatchAll](./String#stringprototypematchall)
 
 Useful for RegularExpressions (RegEx) matching on a string to find all matches and return back positions:
 
@@ -264,11 +264,11 @@ This, no pun intended, is to assist with development of JavaScript in multiple r
 
 By using `globalThis` to match either the `window` or `global` object, developers can adjust their code accordingly.
 
-## BigInt
+## [BigInt](./Primitives#bigint)
 
 Increases the amount of numbers available in JavaScript.
 
-The previous max limit was at 2⁵³
+The previous max limit was at 2<sup>53</sup> - 1
 
 > Note: Numbers that go beyond the previous max number will need to have a `n` appended for the JS engine to recognize them as a `BigInt`
 
