@@ -78,7 +78,7 @@ let newNumber = exampleNumber ?? 7;
 console.log(newNumber); // => 7
 ```
 
-## Private Fields
+## [Private Fields](./object-oriented-programming#private-fields)
 
 The use of private fields really relates to the implementation of `Class` in JavaScript. Private fields can **only** be accessed from within their respective class. This is different from public fields, which can be accessed from outside their class and protected fields which are only accessible from sub-classes.
 
@@ -109,7 +109,7 @@ console.log(orchid.get_color()); // => "green"
 console.log(orchid.#leaf_color); // => Error: Private name #leaf_color is not defined
 ```
 
-## Static Fields
+## [Static Fields](./object-oriented-programming#static-fields)
 
 Prior to static fields, a class would have to be instantiated first.
 
