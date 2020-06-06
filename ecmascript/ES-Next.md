@@ -6,7 +6,7 @@
 
 Many of the features on this page have yet to be fully implemented into modern browsers. Utilizing tools such as Babel will allow developers to start using these new features as Babel will transpile the code down to modern browser equivalent.
 
-## Optional Chaining
+## [Optional Chaining](./optional-chaining)
 
 The problem is essentially trying to access a property that does not exist when the code is executed. Optional chaining solves this by allowing the execution to stop when it hits an optional parameter if the value is not found. Therefore, JavaScript will no longer throw an error. Combine this with another new feature **Nullish Coalescing** and a default value could be applied when a value is not found.
 
@@ -299,3 +299,4 @@ console.log(import.meta);
 - [10 New JavaScript Features in ES2020 That You Should Know - FreeCodeCamp](https://www.freecodecamp.org/news/javascript-new-features-es2020/)
 - [7 New Features Shipping With ES2020 - BetterProgramming](https://medium.com/better-programming/8-new-features-shipping-with-es2020-7a2721f710fb)
 - [ES2020 Has Been Finalized. Here is What I’m Excited About - Bits and Pieces](https://blog.bitsrc.io/es2020-has-been-finalized-here-is-what-im-excited-about-414959bc2f7f)
+- [JavaScript new features for the 2020+ - ItNext.io](https://itnext.io/javascript-new-features-for-the-next-2020-7be2200d4995)
