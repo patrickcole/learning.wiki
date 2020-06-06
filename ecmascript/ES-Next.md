@@ -48,7 +48,7 @@ console.log(plantFlowers()); // => 'orchids'
 console.log(login?.()); // => undefined
 ```
 
-## Nullish Coalescing
+## [Nullish Coalescing](./nullish-coalescing)
 
 Typically to provide a default value for a variable, an OR-statement would be used:
 
@@ -228,7 +228,7 @@ for ( const match of fruits.match(regex)) {
 Now with matchAll, more detailed information is returned:
 
 ```js
-const regex = /\b(apple)+\b/;
+const regex = /\b(apple)+\b/g;
 const fruits = "pear, apple, banana, apple, orange, apple";
 for (const match of fruits.matchAll(regex)) {
   console.log(match);
