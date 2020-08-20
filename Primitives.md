@@ -1,5 +1,17 @@
 # Primitives
 
+## Numbers
+
+## Strings
+
+## Booleans
+
+## Symbols
+
+## null
+
+## undefined
+
 ## BigInt
 
 - Added in ES2020 (ES11)
