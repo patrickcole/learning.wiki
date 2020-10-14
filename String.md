@@ -28,6 +28,22 @@ matches.forEach( result => console.dir(result) );
 // ]
 */
 ```
+
+## String.prototype.replaceAll
+
+- [Coming in ES2021](https://blog.bitsrc.io/the-4-new-features-coming-in-ecmascript-2021-6fa24684b99b)
+- Allows for global string replacement rather than having to use a RegEx
+
+```js
+const phrase = "The cat found the rhatt. The rhatt was looking for cheese!";
+// instead of having to do this:
+const usingReplace = phrase.replace(/rhatt/g, `rat`);
+// you can now do this:
+const usingReplaceAll = phrase.replaceAll(`rhatt`, `rat`);
+```
+
+Easier to understand and no knowledge of Regular Expressions (RegEx) is required!
+
 ## String.prototype.slice
 
 - Arguments are: (startIndex, endIndex)
