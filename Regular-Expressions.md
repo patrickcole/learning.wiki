@@ -312,3 +312,4 @@ phrase.replace(/\w\S*/g, (w) => (w.replace(/^\w/, (c) => c.toUpperCase())));
 - [Capitalizing Strings in JavaScript](https://www.digitalocean.com/community/tutorials/js-capitalizing-strings)
 - [JavaScript Fundamentals: Understanding Regex](https://itnext.io/javascript-fundamentals-understanding-regex-fd81891375e0)
 - [Regex isn't that hard](https://dev.to/dinmon/regex-isn-t-that-hard-2kcf)
+- [A Visual Guide to Regular Expression](https://dev.to/amitness/a-visual-guide-to-regular-expression-i3)
